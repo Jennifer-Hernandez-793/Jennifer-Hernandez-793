@@ -1,16 +1,20 @@
-## Hi there 👋
+# Yo, I'm Jennifer-Hernandez-793
 
-<!--
-**Jennifer-Hernandez-793/Jennifer-Hernandez-793** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creative coder · Julia
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💬 Ask me about debugging
+- 📍 Based in Edmonton Canada
+- 🔭 Currently building a weekend experiment
+- 🎯 Interested in CSS and developer tooling
+- SQL & PostgreSQL
+- Haskell
+- Go
+- Python & pandas
+- TypeScript & React
+- Rust & Linux
+- 🧪 Exploring web performance
+- 📍 Around Edmonton Canada
+- 📚 Learning Rust and SQL
+- ⚡ I still keep a TODO.txt.
+- Big on home labs
+- Trying to keep the plants alive
